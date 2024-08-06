@@ -13,5 +13,10 @@ The left/ right or top/ bottom axes can be identified as maxima either side of t
 
 # Scanning numerical values
 
+## General example
 ![image](https://github.com/user-attachments/assets/2424f037-93f3-45ca-99ae-96dee5ef6a43)
+
+## Monochrome example
+![image](https://github.com/user-attachments/assets/64800f85-f556-471c-94e2-998babae8bb6)
+
 
