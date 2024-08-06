@@ -23,12 +23,13 @@ On clicking 'confirm', the selected directory is shown to the right of the 'conf
 In the **Article details** tab, you can enter information to identify the article. The 'Optional label' is mostly for the user's convenience, but also helps differentiate between articles with the same first author name and publication year:
 
 ![image](https://github.com/user-attachments/assets/db61986e-a5e9-45de-bf8c-1ddf58126978)
-** Figure 2**: Bibliography interface: the ‘article details’ tab
+
+**Figure 2**: Bibliography interface: the ‘article details’ tab
 
 On clicking 'Save article details', the time of data saving is displayed next to the button to provide confirmation (here and for later tabs)
 
 # Host
-3.	Details of the carbon host matrix are entered where available. Different host matrices can be entered in the accordion at the bottom of the tab (see Fig. 3b). (here, differentiated by carbon type and by sulfur loading (wt%)). To ensure consistency and for convenience, common values can be entered in the fields at the top (here, the carbon source, sulfur loading method, conductive additive, binder, and electrode solvent), and copied into the corresponding fields for all of the accordion entries by clicking ‘update common’ (see Fig. 3a). 
+Details of the carbon host matrix are entered where available. Different host matrices can be entered in the accordion at the bottom of the tab (see Fig. 3b). (here, differentiated by carbon type and by sulfur loading (wt%)). To ensure consistency and for convenience, common values can be entered in the fields at the top (here, the carbon source, sulfur loading method, conductive additive, binder, and electrode solvent), and copied into the corresponding fields for all of the accordion entries by clicking ‘update common’ (see Fig. 3a). 
 
 ![image](https://github.com/user-attachments/assets/2580f63a-9a86-48d0-be92-27bcf61de7be)
 
