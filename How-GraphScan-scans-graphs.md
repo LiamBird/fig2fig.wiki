@@ -5,3 +5,5 @@
 ![image](https://github.com/user-attachments/assets/262f78ab-4882-4a34-bfdd-59765532ceb5)
 
 **Figure A**: Schematic showing method of automatic axis identification for graph images with solid enclosing borders
+
+The left/ right or top/ bottom axes can be identified as maxima either side of the image mid-point (shown by dotted and dashed lines in Fig. 7b). 
