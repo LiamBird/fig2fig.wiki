@@ -7,3 +7,5 @@ It is currently designed for lithium-sulfur (Li-S) battery specific articles, bu
 The GUI has two components for data entry:
 * `Bibliography`: for entering details of an article and the reported samples
 * `GraphScan`: for inferring data reported in graphs
+
+An example of the implementation of __version 1__ is available at: https://pubs.acs.org/doi/10.1021/acsmaterialslett.4c01646
